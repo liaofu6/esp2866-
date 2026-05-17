@@ -10,8 +10,8 @@
 LiquidCrystal_I2C lcd(0x3F, 16, 2);
 
 // ************************* 改这里 *************************
-const char* ssid = "2802";
-const char* password = "13858690997";
+const char* ssid = "";
+const char* password = "";
 // **********************************************************
 
 ESP8266WebServer server(80);
